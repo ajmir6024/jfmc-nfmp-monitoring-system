@@ -1,0 +1,27 @@
+:root {
+  --primary-green: #14532D;
+  --dark-green: #0B3D2E;
+  --secondary-green: #166534;
+  --light-green: #F3F7F4;
+  --white: #FFFFFF;
+  --page-background: #F7F9F7;
+  --text-dark: #1F2937;
+  --text-muted: #6B7280;
+  --border-color: #DDE7DF;
+  
+  /* Status Colors */
+  --status-success: #15803D;
+  --status-warning: #B45309;
+  --status-danger: #B91C1C;
+  --status-info: #1D4ED8;
+  
+  /* Shadows */
+  --card-shadow: 0 1px 3px rgba(11, 61, 46, 0.05), 0 1px 2px rgba(11, 61, 46, 0.1);
+  --dropdown-shadow: 0 10px 15px -3px rgba(11, 61, 46, 0.1), 0 4px 6px -2px rgba(11, 61, 46, 0.05);
+
+  /* Layout Dimensions */
+  --sidebar-width: 280px;
+  --sidebar-collapsed-width: 76px;
+  --header-height: 70px;
+  --transition-speed: 0.25s;
+}
